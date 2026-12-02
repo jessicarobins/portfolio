@@ -9,6 +9,20 @@ export const careerStartYear = 2014
 
 export const experience: ExperienceEntry[] = [
   {
+    company: 'Netflix',
+    role: 'Senior Software Engineer',
+    timeframe: 'Sep 2021 – Oct 2026',
+    highlight:
+      'Built a new Studio authorization system, shared access-management tools adopted across 10+ teams and 12 apps, and modernized three apps on the official platform path.',
+  },
+  {
+    company: 'Compass',
+    role: 'Senior Software Engineer II / Engineering Manager',
+    timeframe: 'Feb 2020 – Sep 2021',
+    highlight:
+      'Led a cross-team communications initiative, then continued as technical lead while managing five engineers.',
+  },
+  {
     company: 'LevelUp',
     role: 'Software Engineer',
     timeframe: 'Dec 2017 – Dec 2018',
@@ -20,7 +34,7 @@ export const experience: ExperienceEntry[] = [
     role: 'Front End Engineer',
     timeframe: 'Feb 2017 – Dec 2017',
     highlight:
-      'Led frontend technical direction for a high-profile client project, introducing React, automated testing, and CI tooling to modernize engineering practices.',
+      'Led frontend direction for a high-profile client project, introduced React, automated testing, and CI tooling, and contributed to advertising integrations.',
   },
   {
     company: 'Kit Check, Inc.',
