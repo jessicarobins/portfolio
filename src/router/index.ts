@@ -4,6 +4,7 @@ import WorkView from '../views/WorkView.vue'
 import StoryView from '../views/StoryView.vue'
 import AboutView from '../views/AboutView.vue'
 import ContactView from '../views/ContactView.vue'
+import { trackPageView } from '../analytics'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -47,6 +48,7 @@ const router = createRouter({
 
 router.afterEach((to) => {
   document.title = typeof to.meta.title === 'string' ? to.meta.title : 'Jess is Cool'
+  trackPageView(to.fullPath, document.title)
 })
 
 export default router
