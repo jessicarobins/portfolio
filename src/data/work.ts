@@ -50,15 +50,21 @@ export const work: WorkStory[] = [
         ],
       },
       {
+        heading: 'Delivered reusable workflows that unblocked a team’s migration',
+        paragraphs: [
+          'Built group-based role assignment workflows, including group definition and delegated administrators who could onboard users by adding them to groups. For a customer team migrating from the old authorization platform, I delivered reusable group components that could support its hierarchical crew and production structure while remaining adaptable to other teams’ flatter workflows. I provided both an all-in-one component and smaller composable pieces, with presentational and form-connected options. The work removed a functionality blocker to migration; completion of that team’s migration is not established.',
+        ],
+      },
+      {
         heading: 'Built shared foundations for other teams',
         paragraphs: [
           'Built reusable access-management components and several shared libraries adopted by more than 10 teams across 12 applications. I built a role-aware Playwright library for applications with different authorization requirements; it unblocked every UI app with existing end-to-end tests from migrating to the new system.',
         ],
       },
       {
-        heading: 'Modernized two legacy applications',
+        heading: 'Modernized three applications on the paved path',
         paragraphs: [
-          'I independently modernized two legacy applications, migrating them to TypeScript, Netflix’s shared design system, and the standard build and deployment paved path. I kept the applications current as platform teams introduced new standards, including upgrading Vite and migrating to React Router framework mode. I handled dependency upgrades, security fixes, breaking changes, and migration troubleshooting with platform engineers as needed.',
+          'I independently drove the modernization of three applications, moving all three onto the platform team’s official build and deployment path and upgrading them to the latest React Router framework mode. Two legacy applications also moved to TypeScript and Netflix’s shared design system. I kept the applications current as platform standards evolved, handling dependency and security updates, breaking changes, and migration troubleshooting with platform engineers.',
         ],
       },
       {

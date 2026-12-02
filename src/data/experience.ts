@@ -20,7 +20,7 @@ export const experience: ExperienceEntry[] = [
     role: 'Front End Engineer',
     timeframe: 'Feb 2017 – Dec 2017',
     highlight:
-      'Led frontend technical direction for a high-profile client project, introducing React, automated testing, and CI tooling to modernize engineering practices.',
+      'Led frontend direction for a high-profile client project, introduced React, automated testing, and CI tooling, and contributed to advertising integrations.',
   },
   {
     company: 'Kit Check, Inc.',
