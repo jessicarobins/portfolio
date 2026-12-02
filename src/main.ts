@@ -9,6 +9,7 @@ const measurementId = import.meta.env.VITE_GA_MEASUREMENT_ID?.trim()
 if (measurementId) {
   configure({
     tagId: measurementId,
+    config: { send_page_view: false },
     pageTracker: {
       router,
       useRouteFullPath: true,
